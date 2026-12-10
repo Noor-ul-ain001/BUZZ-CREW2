@@ -33,6 +33,7 @@ export const NAV_LINKS = [
   { label: "About", href: "/about", id: "about" },
   { label: "Services", href: "/services", id: "services" },
   { label: "Work", href: "/work", id: "work" },
+  { label: "Projects", href: "/projects", id: "projects" },
   { label: "Process", href: "/process", id: "process" },
   { label: "Team", href: "/team", id: "team" },
 ];
@@ -67,6 +68,67 @@ export const POSTS = [
   { src: "/images/work/post-16.jpg", title: "Make Your Business Digital", tag: "Web" },
   { src: "/images/work/post-17.jpg", title: "Digital Marketing Agency", tag: "Brand" },
 ];
+
+/** Live websites we designed and built. Each card links to the deployed site. */
+export const PROJECTS = [
+  {
+    name: "Maison Lune",
+    tagline: "Hair & beauty atelier",
+    category: "Beauty · Soho",
+    domain: "salon-nine-kappa.vercel.app",
+    url: "https://salon-nine-kappa.vercel.app/",
+    image: "/images/projects/salon-nine.png",
+  },
+  {
+    name: "Aurel Estates",
+    tagline: "Private residences",
+    category: "Real estate",
+    domain: "real-estate-eta-one-49.vercel.app",
+    url: "https://real-estate-eta-one-49.vercel.app",
+    image: "/images/projects/real-estate.png",
+  },
+  {
+    name: "Lumen Dental Studio",
+    tagline: "Premium esthetic dentistry",
+    category: "Healthcare · Dental",
+    domain: "lumen-dental-studio-ten.vercel.app",
+    url: "https://lumen-dental-studio-ten.vercel.app",
+    image: "/images/projects/lumen-dental.png",
+  },
+  {
+    name: "Maison Hive",
+    tagline: "Atelier · Est. 2026",
+    category: "Fashion · E-commerce",
+    domain: "clothes-pi-three.vercel.app",
+    url: "https://clothes-pi-three.vercel.app/",
+    image: "/images/projects/maison-hive.png",
+  },
+  {
+    name: "Kitchen at Fourteen",
+    tagline: "Home-cooked lunch, ordered the night before",
+    category: "Food & beverage",
+    domain: "resturant-umber-pi.vercel.app",
+    url: "https://resturant-umber-pi.vercel.app/",
+    image: "/images/projects/kitchen-fourteen.png",
+  },
+  {
+    name: "Joules Club",
+    tagline: "Strength training, coached from day one",
+    category: "Fitness & strength",
+    domain: "kilo-strength-club-eight.vercel.app",
+    url: "https://kilo-strength-club-eight.vercel.app/",
+    image: "/images/projects/kilo-strength-club.png",
+  },
+  {
+    name: "West Coast Properties",
+    tagline: "Dubai property, ahead of the brochure",
+    category: "Real estate · Dubai",
+    domain: "westcoast-properties-alpha.vercel.app",
+    url: "https://westcoast-properties-alpha.vercel.app/",
+    image: "/images/projects/westcoast-properties.png",
+    wide: true,
+  },
+] as const;
 
 export const SERVICES = [
   {
