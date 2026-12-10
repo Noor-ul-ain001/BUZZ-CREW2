@@ -12,3 +12,6 @@ next-env.d.ts
 Screenshot*.png
 links..md
 _backup-before-redesign.zip
+
+.vercel
+.env*.local
