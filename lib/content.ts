@@ -69,12 +69,37 @@ export const POSTS = [
   { src: "/images/work/post-17.jpg", title: "Digital Marketing Agency", tag: "Brand" },
 ];
 
+/** Filter groups for the projects gallery. */
+export const PROJECT_GROUPS = ["Beauty & health", "Property", "Lifestyle", "Education"] as const;
+
 /** Live websites we designed and built. Each card links to the deployed site. */
 export const PROJECTS = [
+  {
+    name: "Aurelia",
+    tagline: "Imagine · Discover · Grow — stories and games for curious kids",
+    category: "Education · Kids",
+    group: "Education",
+    domain: "aurelia-learning.vercel.app",
+    url: "https://aurelia-learning.vercel.app/",
+    image: "/images/projects/aurelia-learning.png",
+    wide: true,
+    isNew: true,
+  },
+  {
+    name: "Aurelle",
+    tagline: "Doctor-led aesthetics, quietly refined",
+    category: "Aesthetics · Marylebone",
+    group: "Beauty & health",
+    domain: "aurelle-marylebone.vercel.app",
+    url: "https://aurelle-marylebone.vercel.app/",
+    image: "/images/projects/aurelle-aesthetics.png",
+    isNew: true,
+  },
   {
     name: "Maison Lune",
     tagline: "Hair & beauty atelier",
     category: "Beauty · Soho",
+    group: "Beauty & health",
     domain: "salon-nine-kappa.vercel.app",
     url: "https://salon-nine-kappa.vercel.app/",
     image: "/images/projects/salon-nine.png",
@@ -83,6 +108,7 @@ export const PROJECTS = [
     name: "Aurel Estates",
     tagline: "Private residences",
     category: "Real estate",
+    group: "Property",
     domain: "real-estate-eta-one-49.vercel.app",
     url: "https://real-estate-eta-one-49.vercel.app",
     image: "/images/projects/real-estate.png",
@@ -91,6 +117,7 @@ export const PROJECTS = [
     name: "Lumen Dental Studio",
     tagline: "Premium esthetic dentistry",
     category: "Healthcare · Dental",
+    group: "Beauty & health",
     domain: "lumen-dental-studio-ten.vercel.app",
     url: "https://lumen-dental-studio-ten.vercel.app",
     image: "/images/projects/lumen-dental.png",
@@ -99,6 +126,7 @@ export const PROJECTS = [
     name: "Maison Hive",
     tagline: "Atelier · Est. 2026",
     category: "Fashion · E-commerce",
+    group: "Lifestyle",
     domain: "clothes-pi-three.vercel.app",
     url: "https://clothes-pi-three.vercel.app/",
     image: "/images/projects/maison-hive.png",
@@ -107,6 +135,7 @@ export const PROJECTS = [
     name: "Kitchen at Fourteen",
     tagline: "Home-cooked lunch, ordered the night before",
     category: "Food & beverage",
+    group: "Lifestyle",
     domain: "resturant-umber-pi.vercel.app",
     url: "https://resturant-umber-pi.vercel.app/",
     image: "/images/projects/kitchen-fourteen.png",
@@ -115,6 +144,7 @@ export const PROJECTS = [
     name: "Joules Club",
     tagline: "Strength training, coached from day one",
     category: "Fitness & strength",
+    group: "Beauty & health",
     domain: "kilo-strength-club-eight.vercel.app",
     url: "https://kilo-strength-club-eight.vercel.app/",
     image: "/images/projects/kilo-strength-club.png",
@@ -123,10 +153,10 @@ export const PROJECTS = [
     name: "West Coast Properties",
     tagline: "Dubai property, ahead of the brochure",
     category: "Real estate · Dubai",
+    group: "Property",
     domain: "westcoast-properties-alpha.vercel.app",
     url: "https://westcoast-properties-alpha.vercel.app/",
     image: "/images/projects/westcoast-properties.png",
-    wide: true,
   },
 ] as const;
 

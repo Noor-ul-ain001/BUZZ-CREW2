@@ -15,7 +15,7 @@ export default function ProjectsPage() {
         id="projects"
         eyebrow="Live projects"
         title={["Live sites,", { accent: "real impact" }]}
-        lead="Beauty, property, dental, fashion, food and fitness — websites we designed and built from the ground up. Every card opens the real thing."
+        lead="Education, aesthetics, property, dental, fashion, food and fitness — websites we designed and built from the ground up. Every card opens the real thing."
         stickers={["laptop", "rocket", "trophy"]}
         marquee="Projects"
       />

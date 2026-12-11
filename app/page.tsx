@@ -16,7 +16,7 @@ export default function HomePage() {
         <About compact />
         <Services limit={6} />
         <Work />
-        <Projects />
+        <Projects limit={6} />
         <DialService />
     </main>
   );
