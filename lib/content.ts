@@ -70,7 +70,7 @@ export const POSTS = [
 ];
 
 /** Filter groups for the projects gallery. */
-export const PROJECT_GROUPS = ["Beauty & health", "Property", "Lifestyle", "Education"] as const;
+export const PROJECT_GROUPS = ["Beauty & health", "Property", "Lifestyle", "Education", "Industry"] as const;
 
 /** Live websites we designed and built. Each card links to the deployed site. */
 export const PROJECTS = [
@@ -93,6 +93,16 @@ export const PROJECTS = [
     domain: "aurelle-marylebone.vercel.app",
     url: "https://aurelle-marylebone.vercel.app/",
     image: "/images/projects/aurelle-aesthetics.png",
+    isNew: true,
+  },
+  {
+    name: "Frontier Boring & Drilling",
+    tagline: "Drill deep to clean water — borewells down to 3,000 ft",
+    category: "Borewell drilling",
+    group: "Industry",
+    domain: "deepwell-borewell.vercel.app",
+    url: "https://deepwell-borewell.vercel.app/",
+    image: "/images/projects/deepwell-borewell.png",
     isNew: true,
   },
   {
